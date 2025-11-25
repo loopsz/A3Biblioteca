@@ -70,7 +70,7 @@ public class Biblioteca {
         }
     }
 
- // Pesquisa por título (funciona com parte do título)
+ // Pesquisa por título
     public void pesquisarPorTituloParcial(String titulo) {
         titulo = titulo.toLowerCase();
         boolean achou = false;
@@ -165,7 +165,7 @@ public class Biblioteca {
                         Livro l = Livro.carregarFormato(linha);
                         livros.add(l);
                     } catch (Exception e) {
-                        // linha inválida -> ignora
+            
                     }
                 }
             }
@@ -176,3 +176,4 @@ public class Biblioteca {
         }
     }
 }
+
